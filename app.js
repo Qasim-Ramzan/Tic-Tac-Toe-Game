@@ -18,7 +18,7 @@ const winPatterns = [
 ];
 
 const resetGame = () => {
-    let turnO = true;
+     turnO = true;
     enableBoxes();
     msgCotainer.classList.add("hide");    
 }
@@ -75,3 +75,4 @@ const checkWinner = () => {
 
 newGameBtn.addEventListener("click", resetGame);
 resetBtn.addEventListener("click", resetGame);
+
